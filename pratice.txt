@@ -1,3 +1,7 @@
 stockflow invenetry managemnet 
 
+<<<<<<< HEAD
 Current status : main branch updated
+=======
+Current status : feature branch updated
+>>>>>>> feature/conflict-pratice
