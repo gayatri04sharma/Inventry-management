@@ -1,2 +1,0 @@
-Purchase Validator
-Validation: supplierId required
