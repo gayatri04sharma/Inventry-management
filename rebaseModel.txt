@@ -1,2 +1,0 @@
-Purchase Model
-Fields: supplierId, items, totalAmount
